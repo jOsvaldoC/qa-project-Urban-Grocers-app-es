@@ -1,3 +1,3 @@
-URL_SERVICE = "https://cnt-e9040c0a-4886-4bd1-9749-830bc43c96d6.containerhub.tripleten-services.com"
+URL_SERVICE = "https://cnt-5542dbce-25fb-4b9f-bd5e-8a6bb6b65736.containerhub.tripleten-services.com/"
 CREATE_USER_PATH = "/api/v1/users"
 KITS_PATH = "/api/v1/kits"
